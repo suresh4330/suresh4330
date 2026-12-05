@@ -53,8 +53,8 @@
 ## GitHub Statistics
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=suresh4330&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suresh4330&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+  <img height="170" src="https://raw.githubusercontent.com/suresh4330/suresh4330/output/github-stats.svg" alt="GitHub repository statistics" />
+  <img height="170" src="https://raw.githubusercontent.com/suresh4330/suresh4330/output/top-languages.svg" alt="Most used programming languages" />
 </div>
 
 <div align="center">
@@ -64,7 +64,7 @@
 ## Contribution Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=suresh4330&theme=tokyo-night&hide_border=true" alt="GitHub activity graph" />
+  <img src="https://raw.githubusercontent.com/suresh4330/suresh4330/output/contribution-activity.svg" alt="GitHub contribution activity calendar" />
 </div>
 
 ## Contribution Snake
