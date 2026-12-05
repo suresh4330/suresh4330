@@ -61,10 +61,10 @@
   <img src="https://streak-stats.demolab.com?user=suresh4330&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </div>
 
-## Contribution Activity
+## Recent Public Activity
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/suresh4330/suresh4330/output/contribution-activity.svg" alt="GitHub contribution activity calendar" />
+  <img src="https://raw.githubusercontent.com/suresh4330/suresh4330/output/public-activity.svg" alt="Recent public GitHub activity chart" />
 </div>
 
 ## Contribution Snake
